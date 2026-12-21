@@ -1,5 +1,7 @@
 minimumReleaseAgeExclude:
   - seroval@1.6.10 || 1.6.11
 overrides:
+  # CodeMirror extensions were resolving a second view version, which made their private EditorView types incompatible.
+  '@codemirror/view': 6.44.3
   # @tailwindcss/node pins 1.2.1: GHSA for indexed source-map section offsets, fixed in 1.2.2.
   source-map-js: ^1.2.2
